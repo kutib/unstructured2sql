@@ -1,0 +1,54 @@
+# Core Framework
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# CLI
+click>=8.1.0
+rich>=13.0.0
+tqdm>=4.65.0
+
+# NLP & ML
+spacy>=3.7.0
+scikit-learn>=1.3.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+
+# LLM Integration
+openai>=1.0.0
+anthropic>=0.7.0
+
+# Document Processing
+pypdf>=3.17.0
+pdfplumber>=0.10.0
+python-docx>=1.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0  # PostgreSQL
+pymysql>=1.1.0  # MySQL
+
+# Async & Performance
+asyncio-pool>=0.6.0
+aiofiles>=23.0.0
+
+# Utilities
+python-dateutil>=2.8.0
+chardet>=5.0.0
+rapidfuzz>=3.0.0  # Fuzzy matching for duplicates
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Development
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
